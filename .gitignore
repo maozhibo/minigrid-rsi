@@ -1,0 +1,5 @@
+# Source and configuration only
+/*
+!/*.py
+!/.gitignore
+!/requirements.txt
